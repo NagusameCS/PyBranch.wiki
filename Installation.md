@@ -4,7 +4,7 @@
 
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/pybranch.git
+git clone https://github.com/nagusamecs/pybranch.git
 cd pybranch
 
 # Create virtual environment
