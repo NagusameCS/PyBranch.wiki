@@ -64,7 +64,7 @@ PyBranch/
 
 2. **Basic Setup**
    ```bash
-   git clone https://github.com/yourusername/pybranch.git
+   git clone https://github.com/nagusamecs/pybranch.git
    cd pybranch
    pip install -r requirements.txt
    python main.py
