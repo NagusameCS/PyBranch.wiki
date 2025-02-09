@@ -57,7 +57,7 @@ python3 -c "import tkinter; print(tkinter.TkVersion)"
 
 1. **Clone Repository:**
 ```bash
-git clone https://github.com/yourusername/pybranch.git
+git clone https://github.com/nagusamecs/pybranch.git
 cd pybranch
 ```
 
